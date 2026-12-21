@@ -17,7 +17,6 @@ My hobbies are football, basketball, volleyball, swimming, chess, car travel, hi
 Мои контакты / My contacts:                                                                                                                                                                
 -	e-mail:  v.tikhonov@itikhonov.com                                                                                                                                                         
 -	телеграм:  @TihonovVdm                                                                                                                                                  
-- профиль на Stepik:  https://stepik.org/users/384942328
 
 Мои репозитории с рабочими проектами / My repositories with working projects
 | название репозитория / name repositories |  комментарий / comment |
